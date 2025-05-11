@@ -8,7 +8,7 @@ npm run build
 # Deploying to Vercel
 
 * Connect GitHub repo
-* Set environment variable: REACT_APP_OPENAI_API_KEY
+* Set environment variable: OPENAI_API_KEY
 * Automatic deployments from main or any branch
 
 
