@@ -7,9 +7,9 @@ npm run build
 
 # Deploying to Vercel
 
-1. * Connect GitHub repo
-1. * Set environment variable: REACT_APP_OPENAI_API_KEY
-1. * Automatic deployments from main or any branch
+* Connect GitHub repo
+* Set environment variable: REACT_APP_OPENAI_API_KEY
+* Automatic deployments from main or any branch
 
 
 You can also use Netlify, GitHub Pages (with static build), or your own host.
