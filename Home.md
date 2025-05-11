@@ -6,7 +6,6 @@ A sleek, React-based interface for interacting with a ChatGPT-like model.
 
 - [Getting Started](Getting-Started)
 - [Testing & Coverage](Testing-&-Coverage)
-- [UI Behavior](UI-Behavior)
 - [Folder Structure](Folder-Structure)
 - [Deployment](Deployment)
 
